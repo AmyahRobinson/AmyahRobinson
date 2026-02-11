@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+## I have taken intro programming classes in python and java.
 <!--
 **AmyahRobinson/AmyahRobinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
