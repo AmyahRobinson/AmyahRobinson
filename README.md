@@ -1,5 +1,10 @@
 ## Hi there 👋
 ## I have taken intro programming classes in python and java.
+## ** Major Related Courses Completed **
+## Introduction to Computer Architecture II   
+## INTR INFO LITERACY & RSRCH
+## PROGRAMMING WITH JAVA
+
 <!--
 **AmyahRobinson/AmyahRobinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
